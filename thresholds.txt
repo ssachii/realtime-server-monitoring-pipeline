@@ -1,0 +1,4 @@
+cpu_threshold: 80.84
+mem_threshold: 75.66
+net_in_threshold: 7664.64
+disk_io_threshold: 2338.59
